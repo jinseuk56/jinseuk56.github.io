@@ -5,7 +5,7 @@ description: Analysis and visualization tools for four-dimensional STEM datasets
 importance: 4
 category: software
 github: https://github.com/jinseuk56/4DSTEM_processing
-img: assets/img/projects/4dstem-epie.png
+img: assets/img/projects/4dstem-drca-amorphous-rdf.png
 giscus_comments: false
 ---
 
