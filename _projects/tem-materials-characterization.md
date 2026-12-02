@@ -1,7 +1,7 @@
 ---
 layout: page
 title: TEM-Based Materials Characterization
-description: Connecting nanoscale structure, composition, and phase evolution across functional materials.
+description: Nanoscale structure, composition, and phase evolution in functional materials.
 importance: 4
 category: research
 img: assets/img/projects/hzo-analysis.png
@@ -10,7 +10,7 @@ giscus_comments: false
 
 {% include project-gallery-styles.liquid %}
 
-I use transmission electron microscopes (TEM) to connect local structure and chemistry with the behaviour of functional materials—from carbon and plasmonic nanostructures to ferroelectrics and halide perovskites, thereby elucidating on the structure-property relationships.
+I use transmission electron microscopes (TEM) to connect the local structure and chemistry of functional materials with their behavior, and so to clarify their structure-property relationships. The materials range from carbon and plasmonic nanostructures to ferroelectrics and halide perovskites.
 
 <h2 class="project-section-heading">Visual highlights</h2>
 
@@ -22,10 +22,10 @@ I use transmission electron microscopes (TEM) to connect local structure and che
     {% include figure.liquid path="assets/img/projects/cspbbr3-strain-analysis.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="Strain analysis of beam-sensitive nanoparticles" caption="Atomic-scale strain analysis of a CsPbBr3 nanoparticle." %}
   </div>
   <div class="project-figure">
-    {% include figure.liquid path="assets/img/projects/amorphous-carbon-bonding.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="Data-driven analysis of bonding variation in amorphous carbon" caption="Data-driven analysis connects local bonding variation with amorphous structure." %}
+    {% include figure.liquid path="assets/img/projects/amorphous-carbon-bonding.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="Data-driven analysis of bonding variation in amorphous carbon" caption="Data-driven analysis relates local variations in bonding to the structure of amorphous carbon." %}
   </div>
   <div class="project-figure">
-    {% include figure.liquid path="assets/img/projects/hzo-analysis.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="in situ biasing TEM investigation of hafnium zirconium oxide" caption="in situ TEM analysis of local phase behaviour in hafnium zirconium oxide." %}
+    {% include figure.liquid path="assets/img/projects/hzo-analysis.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="In situ biasing TEM investigation of hafnium zirconium oxide" caption="In situ TEM analysis of local phase behavior in hafnium zirconium oxide." %}
   </div>
   <div class="project-figure">
     {% include figure.liquid path="assets/img/projects/perovskite-heterogeneity.png" class="img-fluid rounded z-depth-1" alt="Nanoscale heterogeneity analysis in lead-halide perovskites" caption="Spatially resolved analysis of nanoscale heterogeneity and phase evolution in lead-halide perovskites." %}

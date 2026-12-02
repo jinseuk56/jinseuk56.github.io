@@ -12,7 +12,7 @@ giscus_comments: false
 {% include project-gallery-styles.liquid %}
 {% include project-repository-link.liquid %}
 
-SENDePSIC is a Python package for exploring atomic structure and crystal phases through three-dimensional radial-average and radial-variance profiles, developed at electron Physical Science Imaging Centre (ePSIC), Diamond Light Source (United Kingdom). It also supports analysis paths for concurrent 4D-STEM–EDX experiments that are currently available at ePSIC.
+SENDePSIC is a Python package developed at the electron Physical Science Imaging Centre (ePSIC), Diamond Light Source (United Kingdom). It explores atomic structure and crystal phases through three-dimensional radial-average and radial-variance profiles, and it also supports the analysis of the concurrent 4D-STEM–EDX experiments currently available at ePSIC.
 
 <h2 class="project-section-heading">Visual highlights</h2>
 

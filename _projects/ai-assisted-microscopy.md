@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Data-driven and AI-assisted Microscopy Analysis
-description: Turning high-dimensional microscopy data into interpretable spectral, structural, and compositional insight.
+description: Data-driven methods that extract spectral, structural, and compositional information from high-dimensional microscopy data.
 importance: 3
 category: research
 img: assets/img/projects/1d-cae-architecture.png
@@ -10,16 +10,16 @@ giscus_comments: false
 
 {% include project-gallery-styles.liquid %}
 
-Modern transmission electron microscopes (TEM) produce increasingly large and high-dimensional datasets, including three-dimensional spectrum imaging and four-dimensional scanning transmission electron microscopy (4D-STEM) measurements. At each probe position, the recorded signal may consist of a spectrum containing thousands of energy channels or a diffraction pattern containing tens of thousands of detector pixels. Extracting interpretable information from these datasets remains challenging because of limited signal-to-noise ratios, particularly under low-dose conditions, as well as the computational demands and subjectivity associated with conventional analysis. I develop data-driven approaches that make those datasets more interpretable while preserving a clear connection to the underlying physics.
+Transmission electron microscopes (TEM) now produce large, high-dimensional datasets, such as three-dimensional spectrum images and four-dimensional scanning transmission electron microscopy (4D-STEM) scans. At each probe position, the detector records a spectrum with thousands of energy channels or a diffraction pattern with tens of thousands of pixels. These datasets are difficult to interpret because the signal-to-noise ratio is limited, particularly at low dose, and because conventional analysis is computationally demanding and depends on the analyst’s judgment. I develop data-driven methods that make these datasets easier to interpret while keeping the results connected to the underlying physics.
 
 <h2 class="project-section-heading">Visual highlights</h2>
 
 <div class="project-gallery">
   <div class="project-figure">
-    {% include figure.liquid path="assets/img/projects/drca-workflow.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="DRCA workflow from high-dimensional microscopy data to clustered features" caption="From multidimensional microscopy data to interpretable feature maps through dimensionality reduction and clustering." %}
+    {% include figure.liquid path="assets/img/projects/drca-workflow.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="DRCA workflow from high-dimensional microscopy data to clustered features" caption="Dimensionality reduction followed by clustering turns multidimensional microscopy data into feature maps that can be interpreted." %}
   </div>
   <div class="project-figure">
-    {% include figure.liquid path="assets/img/projects/4dstem-nmf-analysis.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="Non-negative matrix factorization analysis of 4D-STEM data" caption="A data-driven route from 4D-STEM measurements to interpretable components." %}
+    {% include figure.liquid path="assets/img/projects/4dstem-nmf-analysis.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="Non-negative matrix factorization analysis of 4D-STEM data" caption="Non-negative matrix factorization extracts interpretable components from 4D-STEM data." %}
   </div>
   <div class="project-figure">
     {% include figure.liquid path="assets/img/projects/1d-cae-architecture.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="Architecture of a one-dimensional convolutional autoencoder for spectrum data" caption="A one-dimensional convolutional autoencoder learns a compact representation of microscopy spectra." %}

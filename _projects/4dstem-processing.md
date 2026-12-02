@@ -1,7 +1,7 @@
 ---
 layout: page
 title: 4D-STEM Processing and Visualization
-description: Practical analysis and visualisation tools for four-dimensional STEM datasets.
+description: Analysis and visualization tools for four-dimensional STEM datasets.
 importance: 4
 category: software
 github: https://github.com/jinseuk56/4DSTEM_processing
@@ -12,7 +12,7 @@ giscus_comments: false
 {% include project-gallery-styles.liquid %}
 {% include project-repository-link.liquid %}
 
-This repository collects approachable tools and examples for processing four-dimensional scanning transmission electron microscopy (4D-STEM) data—from diffraction-stack inspection to structural and phase-sensitive analysis.
+This repository contains tools and examples for processing four-dimensional scanning transmission electron microscopy (4D-STEM) data. They range from inspecting a stack of diffraction patterns to structural and phase-sensitive analysis.
 
 <h2 class="project-section-heading">Visual highlights</h2>
 

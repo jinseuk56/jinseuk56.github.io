@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Microscopy Data-Processing Workflows
-description: Correlative and dose-efficient workflows connecting acquisition, classification, and reconstruction.
+description: Correlative, dose-efficient workflows from acquisition to classification and reconstruction.
 importance: 5
 category: research
 img: assets/img/projects/4dstem-processing.png
@@ -10,22 +10,22 @@ giscus_comments: false
 
 {% include project-gallery-styles.liquid %}
 
-The most useful microscopy methods make acquisition and analysis a single coherent experiment, which is important for future transition to autonomous microscopy. My work aims to develop data processing and correlative analysis workflows for extracting complementary structural, spectroscopic, and multi-dimensional information.
+A microscopy method is most useful when acquisition and analysis are designed together as one experiment, and this will matter even more in the transition to autonomous microscopy. I develop data-processing and correlative-analysis workflows that extract complementary structural and spectroscopic information from multidimensional data.
 
 <h2 class="project-section-heading">Visual highlights</h2>
 
 <div class="project-gallery">
   <div class="project-figure">
-    {% include figure.liquid path="assets/img/projects/concurrent-4dstem-edx.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="Concurrent 4D-STEM and EDX acquisition workflow" caption="Concurrent 4D-STEM and EDX acquisition links structural and chemical signals within a shared low-dose experiment." %}
+    {% include figure.liquid path="assets/img/projects/concurrent-4dstem-edx.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="Concurrent 4D-STEM and EDX acquisition workflow" caption="Concurrent 4D-STEM and EDX acquisition records structural and chemical signals in a single low-dose scan." %}
   </div>
   <div class="project-figure">
-    {% include figure.liquid path="assets/img/projects/4dstem-processing.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="4D-STEM data-processing workflow" caption="4D-STEM processing turns a diffraction pattern at every probe position into spatially resolved materials information." %}
+    {% include figure.liquid path="assets/img/projects/4dstem-processing.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="4D-STEM data-processing workflow" caption="4D-STEM processing turns the diffraction pattern at each probe position into spatially resolved information about the material." %}
   </div>
   <div class="project-figure">
     {% include figure.liquid path="assets/img/projects/4dstem-nmf-analysis.png" class="img-fluid rounded z-depth-1" sizes="(min-width: 768px) 45vw, 95vw" alt="Non-negative matrix factorization applied to 4D-STEM data" caption="Non-negative matrix factorization extracts interpretable components from 4D-STEM data." %}
   </div>
   <div class="project-figure">
-    {% include figure.liquid path="assets/img/projects/caetomo-workflow.png" class="img-fluid rounded z-depth-1" alt="CAETomo EELS tomography workflow" caption="A streamlined path from an EELS tilt series to a three-dimensional reconstruction." %}
+    {% include figure.liquid path="assets/img/projects/caetomo-workflow.png" class="img-fluid rounded z-depth-1" alt="CAETomo EELS tomography workflow" caption="The CAETomo workflow, from an EELS tilt series to a three-dimensional reconstruction." %}
   </div>
 </div>
 
