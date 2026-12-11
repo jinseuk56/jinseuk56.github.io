@@ -202,6 +202,24 @@ cv:
         doi: 10.1016/j.ultramic.2021.113314
 
     Presentations:
+      - title: "TARAE: Task-Aware Research and Analysis Environment for Electron Microscopy—an open-source, cross-platform agentic characterization suite"
+        authors: "Y. Tak, I. Yoo, J. Seo, M. Kim*, J. Ryu†*"
+        venue: "Materials Research Society Fall Meeting, Boston, United States"
+        type: Oral presentation
+        date: "2026"
+
+      - title: "Data-driven low-dose concurrent 4D-STEM-EDX mapping of nanoscale heterogeneity in beam-sensitive lead halide perovskite films"
+        authors: "J. Ryu†*, A. Sheader, M. Danaie, D. Hopkinson, K. MacArthur, N. K. Noel, C. Allen"
+        venue: "Materials Research Society Fall Meeting, Boston, United States"
+        type: Oral presentation
+        date: "2026"
+
+      - title: "TARAE: Open-source, cross-platform agentic research software for electron microscopy"
+        authors: "Y. Tak, I. Yoo, J. Seo, M. Kim*, J. Ryu†*"
+        venue: "MSAM 2026, Jeju, South Korea"
+        type: Invited talk
+        date: "2026"
+
       - title: "Concurrent acquisition of many 4D-STEM-EDX data pairs and effective data analysis workflow for beam-sensitive materials"
         authors: "J. Ryu†, A. Sheader, M. Danaie, D. Hopkinson, K. MacArthur, N. Noel, C. Allen*"
         venue: "EMAG 2025, Manchester, United Kingdom"
@@ -248,7 +266,7 @@ cv:
         date: "2023"
 
       - title: "A comprehensive nanoscale characterization of amorphous carbon films through STEM-EELS and 4D-STEM"
-        authors: "J. Ryu†, S. Lee, S. Kim, Y.-C. Joo, M. Kim*"
+        authors: "J. Ryu†*, S. Lee, S. Kim, Y.-C. Joo, M. Kim*"
         venue: "20th International Microscopy Congress, Busan, South Korea"
         type: Oral presentation
         date: "2023"
