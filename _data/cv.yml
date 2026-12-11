@@ -209,7 +209,7 @@ cv:
         date: "2026"
 
       - title: "Data-driven low-dose concurrent 4D-STEM-EDX mapping of nanoscale heterogeneity in beam-sensitive lead halide perovskite films"
-        authors: "J. Ryu†*, A. Sheader, M. Danaie, D. Hopkinson, K. MacArthur, N. K. Noel, C. Allen"
+        authors: "J. Ryu†, A. Sheader, M. Danaie, D. Hopkinson, K. MacArthur, N. K. Noel*, C. Allen*"
         venue: "Materials Research Society Fall Meeting, Boston, United States"
         type: Oral presentation
         date: "2026"
